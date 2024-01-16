@@ -15,5 +15,4 @@
 ### Bugs
 * Entry text _**font errors in Zawgyi Locale devices**_
 * _**Accessibility font size and display size**_ (**_next-release_**)
-* _**Incomplete Rounded Launcher icon**_ (**_next-release_**)
  
